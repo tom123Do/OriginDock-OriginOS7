@@ -1,4 +1,4 @@
-package io.github.origindock;
+package io.github.tom123do.origindock;
 
 import android.content.Context;
 import android.content.Intent;

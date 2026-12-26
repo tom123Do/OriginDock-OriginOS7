@@ -1,4 +1,4 @@
-package io.github.origindock;
+package io.github.tom123do.origindock;
 
 /** JVM tests for the pure rules; run by build.ps1 -Test. */
 public final class RulesTest {

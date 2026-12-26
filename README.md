@@ -38,7 +38,7 @@
 | 🗂️ **让出列表空间** | 隐藏命中的通知行；全部子行被收纳的分组整行 `GONE`；其后无可见行的分区标题一并 `GONE`。 |
 | 🎛️ **自带设置页** | 勾选要收纳的应用、总开关、探测模式，以及列数/行数/图标大小/间距/偏移。修改设置无需重启。 |
 | 🧩 **不硬编码 ROM 类** | 不引用具体 `com.android.systemui.*` 私有类名或资源 id，运行时通过视图树、文本与 `StatusBarNotification` 反射链自动发现锚点。 |
-| 🔒 **无网络权限** | 仅申请签名级自有控制权限 `io.github.origindock.permission.CONTROL`，用于设置页与 SystemUI 进程同步配置；无 INTERNET 权限，不联网、不上传数据。 |
+| 🔒 **无网络权限** | 仅申请签名级自有控制权限 `io.github.tom123do.origindock.permission.CONTROL`，用于设置页与 SystemUI 进程同步配置；无 INTERNET 权限，不联网、不上传数据。 |
 
 ---
 
@@ -62,7 +62,7 @@ OriginOS 7 的窗口发现、通知行读取、时钟定位、隐藏逻辑和动
 | Android | Android 17（SDK 37） |
 | 构建 | `PD2405B_A_17.2.15.7.W10` |
 | Root / 框架 | Root + LSPosed（实测模块由 LSPosed 注入 `com.android.systemui`） |
-| 模块 | `io.github.origindock`，**0.2.8**（versionCode 10），minSdk 33 / targetSdk 36 |
+| 模块 | `io.github.tom123do.origindock`，**0.2.8**（versionCode 10），minSdk 33 / targetSdk 36 |
 | 屏幕/布局 | 1260×2800 竖屏，默认显示大小实测 |
 
 **只在上表这一套 vivo / OriginOS 7 真机上测试过。** 其他 vivo/iQOO 机型、其他 OriginOS 版本、横屏、折叠屏、系统更新后的 SystemUI 均未验证。
@@ -91,7 +91,7 @@ OriginOS 7 的窗口发现、通知行读取、时钟定位、隐藏逻辑和动
 
 ### 安装步骤
 
-1. 下载 [`release/OriginDock-0.2.8.apk`](release/OriginDock-0.2.8.apk)（SHA-256：`d4811c798e7a587c3edbf60d2e07c20a6fa8bdd55f7180f32029f78b7e9fe365`）。
+1. 下载 [`release/OriginDock-0.2.8.apk`](release/OriginDock-0.2.8.apk)（SHA-256：`9abd10a2c503969ffb3f90246ff3fbb768943ddb2eee231ef79bc516db0fe4f4`）。
 2. 安装 APK；桌面会显示「常驻通知收纳」设置页。
 3. 在 LSPosed 中启用模块，作用域**只勾选「系统界面（`com.android.systemui`）」**。
 4. 重启一次 SystemUI：
@@ -112,7 +112,7 @@ OriginOS 7 的窗口发现、通知行读取、时钟定位、隐藏逻辑和动
 
 ### 卸载 / 恢复原样
 
-在 LSPosed 中停用模块并重启 SystemUI（或重启手机），或 `adb uninstall io.github.origindock`。SystemUI 的数据目录可能留下一个很小的设置文件，不影响系统。
+在 LSPosed 中停用模块并重启 SystemUI（或重启手机），或 `adb uninstall io.github.tom123do.origindock`。SystemUI 的数据目录可能留下一个很小的设置文件，不影响系统。
 
 ---
 

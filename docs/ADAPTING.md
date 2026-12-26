@@ -58,7 +58,7 @@
 | `ShadeHeaderController` / `big_time` / 时钟父容器 | `Dock.findClock` 的文本/id 发现 + `clock.getRootView()` 定位 | 无硬编码 id |
 | `DockBar` 直接加到 header | 加到窗口根（DecorView）的最后一个子 View | `onPreDraw` 逐帧跟随时钟坐标、缩放、透明度 |
 | `Rules`（ColorOS ids） | 保留 ColorOS 的 10004/10005，另加 vivo/`android` 的 channel 规则 | 默认目标仍是 USB 与 LSPosed |
-| 签名权限 + 有序广播 | 同名协议（包名换成 `io.github.origindock`） | 设置页与模块进程各存一份 prefs |
+| 签名权限 + 有序广播 | 同名协议（包名换成 `io.github.tom123do.origindock`） | 设置页与模块进程各存一份 prefs |
 
 ## 收尾
 

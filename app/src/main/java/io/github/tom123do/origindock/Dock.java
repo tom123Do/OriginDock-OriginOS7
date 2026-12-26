@@ -1,4 +1,4 @@
-package io.github.origindock;
+package io.github.tom123do.origindock;
 
 import android.app.KeyguardManager;
 import android.app.Notification;

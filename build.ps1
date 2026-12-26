@@ -19,7 +19,7 @@ $ErrorActionPreference = 'Stop'
 
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $app = Join-Path $root 'app\src\main'
-$src = Join-Path $app 'java\io\github\origindock'
+$src = Join-Path $app 'java\io\github\tom123do\origindock'
 $version = (Select-String -Path (Join-Path $src 'Contract.java') -Pattern 'VERSION\s*=\s*"([^"]+)"' |
         Select-Object -First 1).Matches[0].Groups[1].Value
 if (-not $version) { throw 'Could not read Contract.VERSION' }
@@ -99,7 +99,7 @@ New-Item -ItemType Directory -Force -Path $testDir | Out-Null
 & $javac --release 17 -proc:none -encoding UTF-8 -d $testDir `
     (Join-Path $src 'Contract.java') (Join-Path $src 'Rules.java') (Join-Path $root 'tests\RulesTest.java')
 if ($LASTEXITCODE -ne 0) { throw 'javac failed for the rules test' }
-& $java -cp $testDir io.github.origindock.RulesTest
+& $java -cp $testDir io.github.tom123do.origindock.RulesTest
 if ($LASTEXITCODE -ne 0) { throw 'RulesTest failed' }
 
 # ---------------------------------------------------------------- resources

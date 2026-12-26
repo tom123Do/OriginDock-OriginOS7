@@ -40,7 +40,7 @@ Icons fade in (~260 ms) and fade out (~140 ms) with the shade animation and foll
 | 🗂️ **Reclaim list space** | Matching rows are set to `GONE`; a group whose child rows are all docked is hidden as a whole, and empty section headers with no remaining visible rows are hidden too. |
 | 🎛️ **Built-in settings UI** | Pick target apps, master switch, probe mode, and grid columns/rows/icon size/spacing/offset. Changes take effect without rebooting. |
 | 🧩 **No hardcoded ROM classes** | Does not reference concrete `com.android.systemui.*` private classes or resource ids; discovers anchors at runtime via the view tree, text and `StatusBarNotification` reflection chain. |
-| 🔒 **No network permission** | Declares only its own signature-level control permission `io.github.origindock.permission.CONTROL` to sync config between the settings UI and SystemUI. No INTERNET permission; no network access or data upload. |
+| 🔒 **No network permission** | Declares only its own signature-level control permission `io.github.tom123do.origindock.permission.CONTROL` to sync config between the settings UI and SystemUI. No INTERNET permission; no network access or data upload. |
 
 ---
 
@@ -64,7 +64,7 @@ The OriginOS 7 window discovery, notification-row lookup, clock locating, hiding
 | Android | Android 17 (SDK 37) |
 | Build | `PD2405B_A_17.2.15.7.W10` |
 | Root / framework | Root + LSPosed (module injected into `com.android.systemui`) |
-| Module | `io.github.origindock`, **0.2.8** (versionCode 10), minSdk 33 / targetSdk 36 |
+| Module | `io.github.tom123do.origindock`, **0.2.8** (versionCode 10), minSdk 33 / targetSdk 36 |
 | Screen / layout | 1260×2800 portrait, default display size |
 
 **Only the exact environment above has been verified on a real device.** Other vivo/iQOO models, other OriginOS versions, landscape, foldables, or newer SystemUI builds have not been verified.
@@ -93,7 +93,7 @@ The OriginOS 7 window discovery, notification-row lookup, clock locating, hiding
 
 ### Installing
 
-1. Download [`release/OriginDock-0.2.8.apk`](release/OriginDock-0.2.8.apk) (SHA-256: `d4811c798e7a587c3edbf60d2e07c20a6fa8bdd55f7180f32029f78b7e9fe365`).
+1. Download [`release/OriginDock-0.2.8.apk`](release/OriginDock-0.2.8.apk) (SHA-256: `9abd10a2c503969ffb3f90246ff3fbb768943ddb2eee231ef79bc516db0fe4f4`).
 2. Install the APK; a "常驻通知收纳" settings screen appears in the launcher.
 3. In LSPosed, enable the module and tick **only "System UI (`com.android.systemui`)"** in scope.
 4. Restart SystemUI once:
@@ -114,7 +114,7 @@ The OriginOS 7 window discovery, notification-row lookup, clock locating, hiding
 
 ### Uninstall / rollback
 
-Disable the module in LSPosed and restart SystemUI (or reboot), or `adb uninstall io.github.origindock`. A tiny settings file may remain in SystemUI's data directory, which does not affect the system.
+Disable the module in LSPosed and restart SystemUI (or reboot), or `adb uninstall io.github.tom123do.origindock`. A tiny settings file may remain in SystemUI's data directory, which does not affect the system.
 
 ---
 

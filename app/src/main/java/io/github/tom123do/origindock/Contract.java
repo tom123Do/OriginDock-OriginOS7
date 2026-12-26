@@ -1,4 +1,4 @@
-package io.github.origindock;
+package io.github.tom123do.origindock;
 
 import java.util.Arrays;
 import java.util.Collections;
@@ -9,7 +9,7 @@ import java.util.Set;
 final class Contract {
     static final String VERSION = "0.2.8";
     static final String TAG = "OriginDock";
-    static final String PACKAGE = "io.github.origindock";
+    static final String PACKAGE = "io.github.tom123do.origindock";
     static final String SYSTEM_UI = "com.android.systemui";
 
     /** Settings app SharedPreferences file; SystemUI keeps its own in device-protected storage. */
