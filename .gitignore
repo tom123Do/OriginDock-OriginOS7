@@ -1,0 +1,10 @@
+.build/
+dist/
+*.apk
+!release/OriginDock-0.2.8.apk
+*.class
+*.idsig
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

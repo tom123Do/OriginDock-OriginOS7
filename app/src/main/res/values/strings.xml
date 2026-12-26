@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">常驻通知收纳</string>
+    <string name="xposed_description">把通知栏时钟旁的常驻通知收成小图标（OriginOS 7 / Android 17）：隐藏后让出列表空间、空分组与空分组标题一并收起；支持点击临时展开、长按进通知设置、圆形图标网格（列数/行数/大小/间距/偏移）设置。只勾选「系统界面」；首次启用或更新后重启系统界面。其他系统未验证，可用设置页的探测模式排查。</string>
+
+    <string-array name="xposed_scope">
+        <item>com.android.systemui</item>
+    </string-array>
+</resources>
